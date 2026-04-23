@@ -1,0 +1,16 @@
+mediapipe==0.10.33
+opencv-python
+torch
+torchvision
+streamlit
+numpy
+pandas
+scikit-learn
+joblib
+gtts
+tqdm
+seaborn
+matplotlib
+pyspellchecker
+anthropic
+scipy
